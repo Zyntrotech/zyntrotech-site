@@ -17,8 +17,8 @@ window.TRANSLATIONS = {
     /* Méta descriptions — identiques aux meta description statiques (120-160 car.) */
     "meta.home.desc":     "Conseil en data, BI, IA et développement logiciel. On transforme vos données en tableaux de bord clairs, en IA utile et en applications sur mesure.",
     "meta.services.desc": "Du tableau de bord à l’IA sur mesure : business intelligence, data science, intelligence artificielle et développement logiciel par ZYNTROTECH.",
-    "meta.about.desc":    "ZYNTROTECH, c’est le conseil en data, IA et logiciel qui transforme vos chiffres en décisions. Basé à Paris, partout en France et à distance.",
-    "meta.contact.desc":  "Une question, un projet data, IA ou logiciel ? Contactez ZYNTROTECH à Paris — réponse sous 48 h, sans engagement.",
+    "meta.about.desc":    "ZYNTROTECH, c’est le conseil en data, IA et logiciel qui transforme vos chiffres en décisions. Basé en Île-de-France, partout en France et à distance.",
+    "meta.contact.desc":  "Une question, un projet data, IA ou logiciel ? Contactez ZYNTROTECH en Île-de-France — réponse sous 48 h, sans engagement.",
 
     /* Navigation */
     "nav.home":     "Accueil",
@@ -75,7 +75,7 @@ window.TRANSLATIONS = {
     "home.hero.lead":    "On transforme vos données en tableaux de bord clairs, en IA utile et en applications sur mesure. Résultat : plus de clarté, moins de temps perdu, une vraie longueur d’avance.",
     "home.hero.cta1":    "Parler de mon projet",
     "home.hero.cta2":    "Découvrir nos services",
-    "home.hero.m1n": "Paris",
+    "home.hero.m1n": "Île-de-France",
     "home.hero.m1l": "France · à distance",
     "home.hero.m2n": "4 expertises",
     "home.hero.m2l": "Un seul interlocuteur",
@@ -163,7 +163,7 @@ window.TRANSLATIONS = {
     "faq.q5": "Que se passe-t-il après la livraison ?",
     "faq.a5": "Vos équipes sont formées pour reprendre la main. Nous pouvons aussi assurer un suivi et faire évoluer l’outil si vous le souhaitez.",
     "faq.q6": "Travaillez-vous à distance ?",
-    "faq.a6": "Oui, partout en France et à distance. Basés à Paris, nous nous adaptons à votre organisation.",
+    "faq.a6": "Oui, partout en France et à distance. Basés en Île-de-France, nous nous adaptons à votre organisation.",
 
     /* Services — page */
     "services.hero.eyebrow": "Services",
@@ -311,8 +311,8 @@ window.TRANSLATIONS = {
     /* Meta descriptions */
     "meta.home.desc":     "Data, BI, AI and software consulting. We turn your data into clear dashboards, useful AI and custom applications.",
     "meta.services.desc": "From dashboards to custom AI: business intelligence, data science, artificial intelligence and software development by ZYNTROTECH.",
-    "meta.about.desc":    "ZYNTROTECH is the data, AI and software consulting firm that turns your numbers into decisions. Based in Paris, across France and remotely.",
-    "meta.contact.desc":  "A question or a data, AI or software project? Contact ZYNTROTECH in Paris — reply within 48 hours, no strings attached.",
+    "meta.about.desc":    "ZYNTROTECH is the data, AI and software consulting firm that turns your numbers into decisions. Based in Île-de-France, across France and remotely.",
+    "meta.contact.desc":  "A question or a data, AI or software project? Contact ZYNTROTECH in Île-de-France — reply within 48 hours, no strings attached.",
 
     /* Navigation */
     "nav.home":     "Home",
@@ -369,7 +369,7 @@ window.TRANSLATIONS = {
     "home.hero.lead":    "We turn your data into clear dashboards, useful AI and custom apps. The result: more clarity, less wasted time, a real head start.",
     "home.hero.cta1":    "Discuss my project",
     "home.hero.cta2":    "Explore our services",
-    "home.hero.m1n": "Paris",
+    "home.hero.m1n": "Île-de-France",
     "home.hero.m1l": "France · remote",
     "home.hero.m2n": "4 areas of expertise",
     "home.hero.m2l": "One single contact",
@@ -457,7 +457,7 @@ window.TRANSLATIONS = {
     "faq.q5": "What happens after delivery?",
     "faq.a5": "Your teams are trained to take over. We can also provide ongoing support and evolve the tool if you wish.",
     "faq.q6": "Do you work remotely?",
-    "faq.a6": "Yes, across France and remotely. Based in Paris, we adapt to your organisation.",
+    "faq.a6": "Yes, across France and remotely. Based in Île-de-France, we adapt to your organisation.",
 
     /* Services — page */
     "services.hero.eyebrow": "Services",
