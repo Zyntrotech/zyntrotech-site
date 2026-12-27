@@ -51,17 +51,17 @@ window.TRANSLATIONS = {
     "nubireo.cta": "Découvrir Nubireo",
 
     "krichri.eyebrow": "Immobilier au Maroc",
-    "krichri.title":   "KriChri",
+    "krichri.title":   "ChriKri",
     "krichri.by":      "Édité par ZYNTROTECH",
     "krichri.tagline": "L’immobilier au Maroc, en toute clarté",
-    "krichri.text":    "KriChri réunit les annonces de location et de vente du Maroc — appartements, villas, maisons — en un seul endroit. Chaque annonce est vérifiée avant sa mise en ligne, les doublons sont regroupés et chaque prix est comparé à celui du quartier.",
+    "krichri.text":    "ChriKri réunit les annonces de location et de vente du Maroc — appartements, villas, maisons — en un seul endroit. Chaque annonce est vérifiée avant sa mise en ligne, les doublons sont regroupés et chaque prix est comparé à celui du quartier.",
     "krichri.b1": "Annonces vérifiées par l’équipe avant publication",
     "krichri.b2": "Un bien, une annonce : les doublons entre sites sont regroupés",
     "krichri.b3": "Prix au m², repère du quartier et baisses de prix signalées",
-    "krichri.cta": "Découvrir KriChri",
+    "krichri.cta": "Découvrir ChriKri",
 
     "home.hero.annTag":  "Nouveau",
-    "home.hero.annText": "Sokestra — réseaux sociaux orchestrés par l’IA",
+    "home.hero.annText": "ChriKri — l’immobilier au Maroc, en toute clarté",
 
     "soon.eyebrow": "À venir",
     "soon.title":   "Notre prochain produit",
@@ -345,17 +345,17 @@ window.TRANSLATIONS = {
     "nubireo.cta": "Discover Nubireo",
 
     "krichri.eyebrow": "Real estate in Morocco",
-    "krichri.title":   "KriChri",
+    "krichri.title":   "ChriKri",
     "krichri.by":      "Built by ZYNTROTECH",
     "krichri.tagline": "Moroccan real estate, made clear",
-    "krichri.text":    "KriChri brings Morocco’s rental and sale listings — apartments, villas, houses — together in one place. Every listing is checked before it goes live, duplicates are merged and each price is compared with the neighbourhood.",
+    "krichri.text":    "ChriKri brings Morocco’s rental and sale listings — apartments, villas, houses — together in one place. Every listing is checked before it goes live, duplicates are merged and each price is compared with the neighbourhood.",
     "krichri.b1": "Listings checked by our team before publication",
     "krichri.b2": "One property, one listing: cross-site duplicates are merged",
     "krichri.b3": "Price per m², neighbourhood benchmark and price drops flagged",
-    "krichri.cta": "Discover KriChri",
+    "krichri.cta": "Discover ChriKri",
 
     "home.hero.annTag":  "New",
-    "home.hero.annText": "Sokestra — AI-orchestrated social media",
+    "home.hero.annText": "ChriKri — Moroccan real estate, made clear",
 
     "soon.eyebrow": "Coming soon",
     "soon.title":   "Our next product",
